@@ -1,0 +1,62 @@
+.landing-nav-bar {
+    display: flex;
+    height: 60px;
+    justify-content: space-between;
+    align-items: stretch; /* Changed from center to stretch */
+    padding: 0rem 1rem;
+    background: linear-gradient(to left, #3FA7D6, #59CD90);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-links {
+    display: flex;
+    align-items: stretch; /* Changed from center to stretch */
+    height: 100%;
+}
+
+.separator {
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.7);
+    margin: 0 15px;
+    flex-shrink: 0;
+    /* Remove height: 100% and use align-self instead */
+    align-self: stretch;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center; /* Center text vertically */
+}
+
+.nav-link:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+.logo img {
+    height: 40px;
+    width: auto;
+}

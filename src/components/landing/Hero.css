@@ -1,0 +1,88 @@
+.hero-container {
+    height: 100vh;
+    width: 99vw; /* Change to 100vw to ensure full viewport width */
+    max-width: 100%; /* Prevent horizontal overflow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('/src/assets/image/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    left: 0; /* Ensure it starts from the left edge */
+    right: 0; /* Ensure it extends to the right edge */
+    box-sizing: border-box; /* Include padding and border in element's width */
+}
+
+
+.hero-content {
+    text-align: center;
+    color: white; /* Makes text visible against dark backgrounds */
+    z-index: 1; /* Ensures content appears above the background */
+    padding: 20px;
+    max-width: 800px;
+}
+
+.hero-button {
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero-button:hover {
+    background-color: #0056b3;
+}
+
+
+.hero-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay for better text readability */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.hero-button {
+    padding: 12px 30px;
+    background: linear-gradient(to right, #3FA7D6, #59CD90);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transform: scale(1.05);
+}
