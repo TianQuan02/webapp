@@ -2,7 +2,7 @@
     display: flex;
     height: 60px;
     justify-content: space-between;
-    align-items: stretch; /* Changed from center to stretch */
+    align-items: stretch;
     padding: 0rem 1rem;
     background: linear-gradient(to left, #3FA7D6, #59CD90);
     color: white;
@@ -27,7 +27,7 @@
 
 .nav-links {
     display: flex;
-    align-items: stretch; /* Changed from center to stretch */
+    align-items: stretch;
     height: 100%;
 }
 
@@ -36,7 +36,6 @@
     background-color: rgba(255, 255, 255, 0.7);
     margin: 0 15px;
     flex-shrink: 0;
-    /* Remove height: 100% and use align-self instead */
     align-self: stretch;
 }
 
@@ -47,7 +46,7 @@
     border-radius: 4px;
     transition: all 0.3s ease;
     display: flex;
-    align-items: center; /* Center text vertically */
+    align-items: center;
 }
 
 .nav-link:hover {

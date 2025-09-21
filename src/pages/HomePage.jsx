@@ -6,6 +6,7 @@ import ReinforcingStatement from "../components/landing/ReinforcingStatement.jsx
 import LandingNavBar from "../components/landing/LandingNavBar.jsx";
 import TestimonialCard from "../components/landing/TestimonialCard.jsx";
 import ContactForm from "../components/landing/ContactForm.jsx";
+import FeatureCards from "../components/landing/FeatureCards.jsx";
 
 import featureImage1 from '/src/assets/image/featureimg.jpeg'
 import featureImage2 from '/src/assets/image/featureimg2.jpeg'
@@ -39,9 +40,7 @@ const HomePage = () => (
             avatarSrc={userImg}
         />
         <ContactForm />
-
-
-
+        <FeatureCards />
     </div>
 );
 
