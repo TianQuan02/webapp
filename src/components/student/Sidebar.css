@@ -1,0 +1,148 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(to bottom, #49b4e8, #3cb99c);
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 10;
+    transition: width 0.3s ease;
+}
+
+.sidebar.collapsed {
+    width: 80px;
+}
+
+/* User info section */
+.user-info {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.avatar-container {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-details {
+    margin-left: 12px;
+    overflow: hidden;
+}
+
+.greeting {
+    margin: 0;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.username {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Nav links */
+.student-nav-links {
+    flex: 1;
+    padding: 1rem 0;
+    overflow-y: auto;
+}
+
+.student-nav-link {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.-student-nav-link:hover, .student-nav-link.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    opacity: 1;
+}
+
+.icon {
+    font-size: 1.2rem;
+    margin-right: 12px;
+}
+
+.sidebar.collapsed .icon {
+    margin-right: 0;
+}
+
+.sidebar-footer {
+    padding: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.bottom-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.action-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+    padding: 8px;
+    font-size: 0.9rem;
+}
+
+.action-btn:hover {
+    opacity: 1;
+}
+
+.sidebar.collapsed .bottom-actions {
+    flex-direction: column;
+    gap: 12px;
+}
+
+.logout-btn {
+    color: #ffd4d4;
+}
+
+.collapse-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+
+.collapse-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
