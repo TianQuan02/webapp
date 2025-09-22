@@ -1,16 +1,18 @@
 import React, { useState } from 'react';
 import './LoginPage.css';
-import logo from '../assets/image/logo.svg'; // You'll need to add this logo file
+import logo from '../assets/image/logo.svg';
+import {useNavigate} from "react-router-dom"; // You'll need to add this logo file
 
 const LoginPage = () => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [showPassword, setShowPassword] = useState(false);
-
+    const navigate = useNavigate();
     const handleSubmit = (e) => {
         e.preventDefault();
         // Add your login logic here
         console.log('Login attempt with:', { email, password });
+        navigate('/dashboard')
     };
 
     const togglePasswordVisibility = () => {
